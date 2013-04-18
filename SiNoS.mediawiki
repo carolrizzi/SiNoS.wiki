@@ -110,12 +110,7 @@ instance of this Situation Listener will handle only situations of type Fever.
      // Listener’s methods
  }
 
-The Situation Listener contains three implementable methods: ''onDisconnection'', ''onSituationActivation'' and ''onSituationDeactivation''. The ''onDisconnection'' method is mandatory and is invoked by the connected SiNoS Service when the respective subscriber is no longer able to listen to that situation channel, as depicted in the code snippet below. There are three reasons why the service disconnects subscribers:
-
-* '''CHANNEL_OFF''': The channel has been closed by the publisher that has opened it.
-* '''SINOS_OFF''': The SiNoS Service has been shut down.
-* '''PUBLISHERS_OFF''': The channel has been closed by the service because there are no publishers connected to it.
-
+The Situation Listener contains three implementable methods: ''onDisconnection'', ''onSituationActivation'' and ''onSituationDeactivation''. The ''onDisconnection'' method is mandatory and is invoked by the connected SiNoS Service when the respective subscriber is no longer able to listen to that situation channel, as depicted in the code snippet below.
 
  @Override
  public void onDisconnection(DisconnectionReason reason) {
@@ -132,6 +127,12 @@ The Situation Listener contains three implementable methods: ''onDisconnection''
  
      System.exit(0);
  }
+
+There are three reasons why the service disconnects subscribers:
+
+* '''CHANNEL_OFF''': The channel has been closed by the publisher that has opened it.
+* '''SINOS_OFF''': The SiNoS Service has been shut down.
+* '''PUBLISHERS_OFF''': The channel has been closed by the service because there are no publishers connected to it.
 
 The other two methods (''onSituationActivation'' and ''onSituationDeactivation'') are optional. The ''onSituationActivation'' is invoked when the service receives a notification about a situation’s activation; the ''onSituationDeactivation'' is invoked on notifications about a situation’s deactivation. Both methods receive as parameter the situation object being notified.
 
