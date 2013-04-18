@@ -116,6 +116,7 @@ The Situation Listener contains three implementable methods: ''onDisconnection''
 * '''SINOS_OFF''': The SiNoS Service has been shut down.
 * '''PUBLISHERS_OFF''': The channel has been closed by the service because there are no publishers connected to it.
 
+
  @Override
  public void onDisconnection(DisconnectionReason reason) {
  
