@@ -112,8 +112,8 @@ instance of this Situation Listener will handle only situations of type Fever.
 
 The Situation Listener contains three implementable methods: ''onDisconnection'', ''onSituationActivation'' and ''onSituationDeactivation''. The ''onDisconnection'' method is mandatory and is invoked by the connected SiNoS Service when the respective subscriber is no longer able to listen to that situation channel, as depicted in the code snippet below.
 
+ @Override
  public void onDisconnection(DisconnectionReason reason) {
- 
      if (reason.equals(DisconnectionReason.CHANNEL_OFF)) {
          System.out.println("The channel has been closed.");
  
