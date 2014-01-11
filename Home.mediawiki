@@ -31,6 +31,8 @@ Both helpers are responsible for preventing developers from performing invalid r
 
 ![SiNoS' General Architecture](https://www.dropbox.com/s/cpbaopy01q3eaeu/GeneralArchitecture.png)
 
+{{colbegin}}
+{{
 == Downloads ==
 
 '''SiNoS 1.0.0'''
@@ -44,8 +46,11 @@ Both helpers are responsible for preventing developers from performing invalid r
 * [http://git.pop-es.rnp.br/sinos/blob/master/SiNoS/pkg/sinos.publisher.0.4.4.jar Publisher Helper]
 * [http://git.pop-es.rnp.br/sinos/blob/master/SiNoS/pkg/sinos.subscriber.0.4.4.jar Subscriber Helper]
 * [http://git.pop-es.rnp.br/sinos/blob/master/SiNoS/pkg/sinos-javadoc.zip JavaDoc]
-
+}}
+{{
 == Tutorials ==
 
 * [https://github.com/carolrizzi/SiNoS/wiki/SiNoS-1.0.0 SiNoS 1.0.0]
 * [https://github.com/carolrizzi/SiNoS/wiki/SiNoS-0.4.4 SiNoS 0.4.4]
+}}
+{{colend}}
