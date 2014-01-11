@@ -132,7 +132,7 @@ The Situation Listener also provides mirroring functionality. This feature allow
  }
 
 The code snippet below exemplifies a Drools rule that takes advantage of the mirroring functionality. It uses two distributed situations (Headache and Fever) as conditions to generate a third one (Sinusitis). Note that this rule is implemented in the same manner of a rule that handles local situations, which means that the remote issues are completely transparent to developers. Subscribers are only required to have access to the remote situation type classes, as well as the classes of their participants. For example, the subscriber implementing the rule below should have access to the Headache, Fever and Patient classes. For this purpose, the publisher could, for instance, make available a JAR file containing the packages that provide these classes.
-
+ 
  rule "Sinusitis Detection"
      @role(situation)
      @type(Sinusitis)
@@ -145,12 +145,12 @@ The code snippet below exemplifies a Drools rule that takes advantage of the mir
 
 === Service Connection ===
 
-The Service Connection class registers subscriptions (i.e., instances of Situation Listener) to a specific situation service. The channel to which the subscription is addressed depends on the situation type handled by the Situation Listener. During the instantiation of a Service Connection, developers must provide the host and port of the situation service through which situation notifications will be published, as depicted in the code below.
+The Service Connection class registers subscriptions (i.e., instances of Situation Listener) to a specific situation service. The channel to which the subscription is addressed depends on the situation type handled by the Situation Listener. During the instantiation of a Service Connection, developers must provide the host and port of the situation service through which situation notifications will be published, as depicted in the code below. Subscribers can optionally provide a name to identify the subscriber, which will be randomly generated if not provided.
 
- ServiceConnection service = new ServiceConnection("http://symptomsservice.com", 8080);
+ ServiceConnection service = new ServiceConnection("My Company's Name", "http://symptomsservice.com", 8080);
 
 A subscription is performed by means of the "subscribe" method, which receives a Situation Listener instance as parameter.
-
+ 
  SituationListener<Fever> listener = new SituationListener<Fever>(ksession) {
      // Listener’s methods
  }
@@ -162,6 +162,7 @@ A subscribed listener can be unsubscribed by means of the "ubsubscribe" method, 
 
  service.unsubscribe(listener);
 
-* The second variation allows unsubscribing a method or feature of a given Situation Listener by its type, which may assume three values: activation, deactivation and mirroring.
+* The second variation allows unsubscribing a method or feature of a given Situation Listener by its type, which may assume three values: activation, deactivation or mirroring.
 
  service.unsubscribe(listener, NotificationType.ACTIVATION);
+ 
