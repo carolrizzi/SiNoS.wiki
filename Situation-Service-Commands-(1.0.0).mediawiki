@@ -1,3 +1,4 @@
+
  stop:	Disconnects all publishers and subscribers, closes all channels and stops the service.
  
  chn:	Controls the existing channels.
