@@ -166,3 +166,10 @@ A subscribed listener can be unsubscribed by means of the "ubsubscribe" method, 
  
  service.unsubscribe(listener, NotificationType.ACTIVATION);
  
+SiNoS 1.0.0 also allows subscribers to consult the existing channels in the connected situation service. The method "getChannels" returns a list of ids of the existing channels in the connected service, as depicted in the code snippet below:
+ 
+ System.out.println("List of channels:");
+ for (String channel : service.getChannels()){
+     System.out.println("- " + channel);
+ }
+ 
