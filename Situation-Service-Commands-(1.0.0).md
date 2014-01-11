@@ -1,4 +1,4 @@
-stop:	Disconnects all publishers and subscribers, closes all channels and stops the service.
+`stop:	Disconnects all publishers and subscribers, closes all channels and stops the service.
 
 chn:	Controls the existing channels.
 	If no option is specified, this command lists the existing channels.
@@ -26,4 +26,4 @@ sub:	Controls subscribers.
 	Options:
 	   -f:	Filters the list of subscribers by channel.
 		Usage: sub -f<channel_id>
-		Example: sub -fmyChannelId
+		Example: sub -fmyChannelId`
