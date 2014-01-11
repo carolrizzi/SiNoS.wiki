@@ -3,7 +3,7 @@ We are working on a new version of SCENE able to support SiNoS 1.0.0, which we i
 
 == Situation Service ==
 
-The situation service is an [http://git.pop-es.rnp.br/sinos/blob/master/SiNoS/pkg/sinos.service.0.4.4.jar executable jar], whose service is configured by means of the [http://git.pop-es.rnp.br/sinos/tree/master/SiNoS/sinos.properties sinos.properties] configuration file. This configuration file should be stored in the directory of the jar, otherwise SiNoS uses default values for such properties.
+The situation service is an [http://git.pop-es.rnp.br/sinos/blob/master/SiNoS/pkg/sinos.service.1.0.0.jar executable jar], whose service is configured by means of the [http://git.pop-es.rnp.br/sinos/tree/master/SiNoS/sinos.properties sinos.properties] configuration file. This configuration file should be stored in the directory of the jar, otherwise SiNoS uses default values for such properties.
 
 The situation service's configurable properties are:
 
@@ -39,7 +39,7 @@ To show the manual for situation service commands, type "help" after initialisin
 
 == Publisher Helper ==
 
-In order to publish situation notification by means of SiNoS, developers should download and import [http://git.pop-es.rnp.br/sinos/blob/master/SiNoS/pkg/sinos.publisher.0.4.4.jar SiNoS' API for publishers]. Javadoc is available [http://git.pop-es.rnp.br/sinos/blob/master/SiNoS/pkg/sinos-javadoc.zip here].
+In order to publish situation notification by means of SiNoS, developers should download and import [http://git.pop-es.rnp.br/sinos/blob/master/SiNoS/pkg/sinos.publisher.1.0.0.jar SiNoS' API for publishers]. Javadoc is available [http://git.pop-es.rnp.br/sinos/blob/master/SiNoS/pkg/sinos-javadoc.zip here].
 
 SCENE automatically publishes situation when they are declared as ''public''. A Situation Class is declared as public by adding a ''@Publish'' Java annotation. The ''@Publish'' annotation requires two mandatory parameters, which are the host and port of the situation service through which instances of this class will be published. The code below shows an example of a public situation class implementation.
 
@@ -84,7 +84,7 @@ SiNoS has been developed in order to allow distinct publishers to submit situati
 
 == Subscriber Helper ==
 
-In order to perform subscriptions for receiving situation notifications, developers should download and import [http://git.pop-es.rnp.br/sinos/blob/master/SiNoS/pkg/sinos.subscriber.0.4.4.jar SiNoS' API for subscribers]. Javadoc is available [http://git.pop-es.rnp.br/sinos/blob/master/SiNoS/pkg/sinos-javadoc.zip here].
+In order to perform subscriptions for receiving situation notifications, developers should download and import [http://git.pop-es.rnp.br/sinos/blob/master/SiNoS/pkg/sinos.subscriber.1.0.0.jar SiNoS' API for subscribers]. Javadoc is available [http://git.pop-es.rnp.br/sinos/blob/master/SiNoS/pkg/sinos-javadoc.zip here].
 
 SiNoS' API for subscribers provides two classes: Situation Listener and the Service Connection. The Situation Listener is where subscribers define how to process each kind of situation notification. On the other hand, the Service Connection opens communication with an existing situation service in order to register subscriptions.
 
@@ -98,7 +98,7 @@ instance of this Situation Listener will handle only situations of type Fever.
  }
 
 The Situation Listener contains three implementable methods: ''onDisconnection'', ''onSituationActivation'' and ''onSituationDeactivation''. The ''onDisconnection'' method is mandatory and is invoked by the connected situation service when the respective subscriber is no longer able to listen to that situation channel, as depicted in the code snippet below.
-
+ 
  @Override
  public void onDisconnection(DisconnectionReason reason) {
  
@@ -106,26 +106,25 @@ The Situation Listener contains three implementable methods: ''onDisconnection''
          System.out.println("The channel has been closed.");
  
      } else if (reason.equals(DisconnectionReason.SINOS_OFF)) {
-         System.out.println("SiNoS Server has been finished.");
+         System.out.println("Situation service has been finished.");
  
-     } else if (reason.equals(DisconnectionReason.PUBLISHERS_OFF)){
-         System.out.println("There are no publishers connected.");
+     } else if (reason.equals(DisconnectionReason.UNKNOWN)){
+         System.out.println("Disconnected for unknown reasons");
      }
  
      System.exit(0);
  }
 
-There are three reasons why the service disconnects subscribers:
+Reasons for disconnection may be:
 
-* '''CHANNEL_OFF''': The channel has been closed by the publisher that has opened it.
+* '''CHANNEL_OFF''': The channel has been closed.
 * '''SINOS_OFF''': The situation service has been shut down.
-* '''PUBLISHERS_OFF''': The channel has been closed by the service because there are no publishers connected to it.
+* '''UNKNOWN''': The channel has been closed for unknown reasons.
 
-The other two methods (''onSituationActivation'' and ''onSituationDeactivation'') are optional. The ''onSituationActivation'' is invoked when the service receives a notification about a situation’s activation; the ''onSituationDeactivation'' is invoked on notifications about a situation’s deactivation. Both methods receive as parameter the situation object being notified.
+The other two methods (''onSituationActivation'' and ''onSituationDeactivation'') are optional. The ''onSituationActivation'' is invoked when the service receives a notification about a situation’s activation; the ''onSituationDeactivation'' is invoked on notifications about a situation’s deactivation. Both methods receive as parameter the situation object target of the notification.
 
-The Situation Listener also provides mirroring functionality. This feature allows subscribers to use published situations in their own Working Memory, as if the situations have been detected locally by the subscriber. Mirroring functionality is enabled by passing a Drools Stateful Knowledge Session to the Situation Listener during its instantiation. By doing so, every notified situation will be automatically inserted in the provided knowledge session. The code snippet below depicts an example in which mirroring functionality is activated. In this example, every
-notification about situations of type Fever, either activation or deactivation, will be automatically inserted in the knowledge session provided.
-
+The Situation Listener also provides mirroring functionality. This feature allows subscribers to use published situations in their own Working Memory, as if the situations have been detected locally by the subscriber. Mirroring functionality is enabled by passing a [http://docs.jboss.org/drools/release/5.2.0.M2/drools-expert-docs/html/ch02.html#d0e401 Drools Stateful Knowledge Session] to the Situation Listener during its instantiation. By doing so, every notified situation will be automatically inserted in the provided knowledge session. The code snippet below depicts an example in which mirroring functionality is activated. In this example, every notification about situations of type Fever, either activation or deactivation, will be automatically inserted in the provided knowledge session.
+ 
  StatefulKnowledgeSession ksession = initKnowledgeSession();
  
  SituationListener<Fever> listener = new SituationListener<Fever>(ksession) {
