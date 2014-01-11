@@ -35,7 +35,7 @@ In this version of SiNoS, the service is able to partially control the creation 
 | sub || If no option is specified, this command lists all registered subscribers. || -f (filters list by channel id)
 |}
 
-To show the manual for situation service commands, type "help" after initialising the service. The same manual is available here.
+To show the manual for situation service commands, type "help" after initialising the service. The same manual is available [https://github.com/carolrizzi/SiNoS/wiki/Situation-Service-Commands-(1.0.0) here].
 
 == Publisher Helper ==
 
