@@ -1,4 +1,4 @@
-__TOC__
+{{TOC right}}
 Context-aware applications are capable of autonomously detecting users’ context and react accordingly. Situation-Awareness is one of the techniques used by context-aware application developers for modeling state-of-affairs of interest, by means of composite context information entities, known as ''situations''. Several researches have been conducted in the Situation-Awareness area, with the purpose of providing techniques for modeling and manipulating situations. However, this area of knowledge still lacks of studies for providing proper situation notification management in a distributed environment.
 
 This work proposes a methodology for supporting the development of distributed situation-aware applications. For achieving this goal, we have developed a service-oriented platform, coined ''SiNoS'' (Situation Notification Service), capable of providing: (i) remote situation notification with high level of abstraction and transparence, (ii) notification management of situation lifecycle, (iii) scalability capabilities and (iv) collaborative work between context-aware applications of different domains.
