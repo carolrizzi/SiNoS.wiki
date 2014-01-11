@@ -28,3 +28,4 @@ Situation notifications are performed by means of ''situation channels'', which 
 * '''Subscriber Helper''': provides a friendlier interface for subscribers to communicate with the situation service in order to register subscriptions to specific types of situations.
 
 Both helpers are responsible for preventing developers from performing invalid requests and for hiding implementation details that are not related to the developers’ business logic, such as low-level remote communication issues.
+
