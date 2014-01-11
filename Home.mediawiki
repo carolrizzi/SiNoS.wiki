@@ -1,7 +1,5 @@
 Context-aware applications are capable of autonomously detecting users’ context and react accordingly. Situation-Awareness is one of the techniques used by context-aware application developers for modeling state-of-affairs of interest, by means of composite context information entities, known as ''situations''. Several researches have been conducted in the Situation-Awareness area, with the purpose of providing techniques for modeling and manipulating situations. However, this area of knowledge still lacks of studies for providing proper situation notification management in a distributed environment.
 
-[[http://phaseoneimageprofessor.files.wordpress.com/2013/07/iqpw29_main_image_.jpg]]
-
 This work proposes a methodology for supporting the development of distributed situation-aware applications. For achieving this goal, we have developed a service-oriented platform, coined ''SiNoS'' (Situation Notification Service), capable of providing: (i) remote situation notification with high level of abstraction and transparence, (ii) notification management of situation lifecycle, (iii) scalability capabilities and (iv) collaborative work between context-aware applications of different domains.
 
 SiNoS is a the result of a dissertation proposal. The [http://www.lprm.inf.ufes.br/sites/default/files/SiNoS%20-%20A%20Situation%20Notification%20Service%20Platform%20(Dissertation%20-%20Caroline%20Rizzi%20Raymundo).pdf dissertation] presents techniques and technologies behind SiNoS’ development and discusses the design decisions and implementation details involved in SiNoS’ realization. As proof-of-concept, we develop a case study that exemplifies the concepts involved in SiNoS’ development and has been implemented by means of a application prototype called ''Jamco''. Finally, we conduct a performance evaluation considering scalability issues.
@@ -31,7 +29,7 @@ Situation notifications are performed by means of ''situation channels'', which 
 
 Both helpers are responsible for preventing developers from performing invalid requests and for hiding implementation details that are not related to the developers’ business logic, such as low-level remote communication issues.
 
-[[https://www.dropbox.com/s/cpbaopy01q3eaeu/GeneralArchitecture.png]]
+[[www.dropbox.com/s/cpbaopy01q3eaeu/GeneralArchitecture.png]]
 
 == Downloads ==
 
