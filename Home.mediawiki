@@ -29,7 +29,7 @@ Situation notifications are performed by means of ''situation channels'', which 
 
 Both helpers are responsible for preventing developers from performing invalid requests and for hiding implementation details that are not related to the developers’ business logic, such as low-level remote communication issues.
 
-[[http://dl-web.dropbox.com/get/Public/GeneralArchitecture.png?w=AADguylUu612DLnbebqaR1TelEcnZ4vJRB5hBwbncRC_FQ&_subject_uid=17170220]]
+[[https://dl.dropboxusercontent.com/u/17170220/GeneralArchitecture.png]]
 
 == Downloads ==
 
