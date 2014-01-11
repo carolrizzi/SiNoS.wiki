@@ -1,9 +1,11 @@
+Please, note that this version is not compatible with the previous one (0.4.4).
+We are working on a new version of SCENE able to support SiNoS 1.0.0, which we intend to make available as soon as possible.
 
-== SiNoS Service ==
+== Situation Service ==
 
-SiNoS Service is an [http://git.pop-es.rnp.br/sinos/blob/master/SiNoS/pkg/sinos.service.0.4.4.jar executable jar], whose service is configured by means of the [http://git.pop-es.rnp.br/sinos/tree/master/SiNoS/sinos.properties sinos.properties] configuration file. This configuration file should be stored in the directory of the jar, otherwise SiNoS uses the default values of the configuration properties.
+The situation service is an [http://git.pop-es.rnp.br/sinos/blob/master/SiNoS/pkg/sinos.service.0.4.4.jar executable jar], whose service is configured by means of the [http://git.pop-es.rnp.br/sinos/tree/master/SiNoS/sinos.properties sinos.properties] configuration file. This configuration file should be stored in the directory of the jar, otherwise SiNoS uses default values for such properties.
 
-SiNoS Service's configurable properties are:
+The situation service's configurable properties are:
 
 {| class="wikitable"
 |-
@@ -19,6 +21,21 @@ SiNoS Service's configurable properties are:
 |-
 | java.util.logging.ConsoleHandler.level || Log levels: SEVERE (errors and exceptions), WARNING (warnings and exceptions) or INFO (debug-level output) || INFO
 |}
+
+In this version of SiNoS, the service is able to partially control the creation and closure of situation channels. The situation service's commands are:
+
+{| class="wikitable"
+|-
+! Command !! Description !! Options
+|-
+| chn || Controls the existing channels. If no option is specified, this command lists the existing channels. || -c (close channel), -s (show permission status for channel creation), -p (change current permission for channel creation)
+|-
+| pub || If no option is specified, this command lists all registered publishers. || -f (filters list by channel id)
+|-
+| sub || If no option is specified, this command lists all registered subscribers. || -f (filters list by channel id)
+|}
+
+To show the manual for situation service commands, type "help" after initialising the service. The same manual is available here.
 
 == Publisher Helper ==
 
