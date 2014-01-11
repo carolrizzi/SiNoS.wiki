@@ -1,4 +1,4 @@
- stop:	Disconnects all publishers and subscribers, closes all channels and stops the service.
+ '''stop:'''	Disconnects all publishers and subscribers, closes all channels and stops the service.
  
  chn:	Controls the existing channels.
  	If no option is specified, this command lists the existing channels.
