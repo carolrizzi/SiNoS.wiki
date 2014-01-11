@@ -29,3 +29,4 @@ Situation notifications are performed by means of ''situation channels'', which 
 
 Both helpers are responsible for preventing developers from performing invalid requests and for hiding implementation details that are not related to the developers’ business logic, such as low-level remote communication issues.
 
+![SiNoS' General Architecture](https://www.dropbox.com/s/cpbaopy01q3eaeu/GeneralArchitecture.png)
