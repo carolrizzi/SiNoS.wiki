@@ -1,5 +1,4 @@
 
-
 == SiNoS Service ==
 
 SiNoS Service is an [http://git.pop-es.rnp.br/sinos/blob/master/SiNoS/pkg/sinos.service.0.4.4.jar executable jar], whose service is configured by means of the [http://git.pop-es.rnp.br/sinos/tree/master/SiNoS/sinos.properties sinos.properties] configuration file. This configuration file should be stored in the directory of the jar, otherwise SiNoS uses the default values of the configuration properties.
