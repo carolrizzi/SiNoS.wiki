@@ -80,7 +80,7 @@ SCENE also allows subscribers to readjust some optional configurations of the co
 | timeout || Timeout for trying to reconnect to the service after it is disconnected || 5 minutes
 |}
 
-SiNoS has been developed in order to allow distinct publishers to submit situations to the same channel, so publishers can control their scalability by dividing the publication task between several computers. SCENE does not require from publishers any additional implementation to manifest their intention on using this scalability feature. To publish situations of the same type, publishers are only required to have access to the implemented classes of the considered public situation and of its participants (e.g., by means of a JAR package).
+SiNoS has been developed in order to allow distinct publishers to submit situations to the same channel, so that the task of publishing situation instances of a given type can be shared between several publishers, which may be hosted in different computers. SCENE does not require from publishers any additional implementation to manifest their intention on using this sharing feature. To publish situations of the same type, publishers are only required to have access to the implemented classes of the considered public situation and of its participants (e.g., by means of a JAR package).
 
 == Subscriber Helper ==
 
