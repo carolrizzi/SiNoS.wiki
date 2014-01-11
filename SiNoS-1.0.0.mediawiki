@@ -163,6 +163,6 @@ A subscribed listener can be unsubscribed by means of the "ubsubscribe" method, 
  service.unsubscribe(listener);
 
 * The second variation allows unsubscribing a method or feature of a given Situation Listener by its type, which may assume three values: activation, deactivation or mirroring.
-
+ 
  service.unsubscribe(listener, NotificationType.ACTIVATION);
  
