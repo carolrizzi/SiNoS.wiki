@@ -11,7 +11,7 @@ The situation service's configurable properties are:
 |-
 ! Property !! Description !! Default Value
 |-
-| port || Port in which the SiNoS Service should run || 1099
+| port || Port in which the situation service should run || 1099
 |-
 | attempts || Number of attempts to contact a publisher or subscriber || 10
 |-
@@ -41,7 +41,7 @@ To show the manual for situation service commands, type "help" after initialisin
 
 In order to publish situation notification by means of SiNoS, developers should download and import [http://git.pop-es.rnp.br/sinos/blob/master/SiNoS/pkg/sinos.publisher.0.4.4.jar SiNoS' API for publishers]. Javadoc is available [http://git.pop-es.rnp.br/sinos/blob/master/SiNoS/pkg/sinos-javadoc.zip here].
 
-SCENE automatically publishes situation when they are declared as ''public''. A Situation Class is declared as public by adding a ''@Publish'' Java annotation. The ''@Publish'' annotation requires two mandatory parameters, which are the host and port of the SiNoS Service through which instances of this class will be published. The code below shows an example of a public situation class implementation.
+SCENE automatically publishes situation when they are declared as ''public''. A Situation Class is declared as public by adding a ''@Publish'' Java annotation. The ''@Publish'' annotation requires two mandatory parameters, which are the host and port of the situation service through which instances of this class will be published. The code below shows an example of a public situation class implementation.
 
  package hospital.symptoms.situation;
  
@@ -86,7 +86,7 @@ SiNoS has been developed in order to allow distinct publishers to submit situati
 
 In order to perform subscriptions for receiving situation notifications, developers should download and import [http://git.pop-es.rnp.br/sinos/blob/master/SiNoS/pkg/sinos.subscriber.0.4.4.jar SiNoS' API for subscribers]. Javadoc is available [http://git.pop-es.rnp.br/sinos/blob/master/SiNoS/pkg/sinos-javadoc.zip here].
 
-SiNoS' API for subscribers provides two classes: Situation Listener and the Service Connection. The Situation Listener is where subscribers define how to process each kind of situation notification. On the other hand, the Service Connection opens communication with an existing SiNoS Service in order to register subscriptions.
+SiNoS' API for subscribers provides two classes: Situation Listener and the Service Connection. The Situation Listener is where subscribers define how to process each kind of situation notification. On the other hand, the Service Connection opens communication with an existing situation service in order to register subscriptions.
 
 === Situation Listener ===
 
@@ -97,7 +97,7 @@ instance of this Situation Listener will handle only situations of type Fever.
      // Listener’s methods
  }
 
-The Situation Listener contains three implementable methods: ''onDisconnection'', ''onSituationActivation'' and ''onSituationDeactivation''. The ''onDisconnection'' method is mandatory and is invoked by the connected SiNoS Service when the respective subscriber is no longer able to listen to that situation channel, as depicted in the code snippet below.
+The Situation Listener contains three implementable methods: ''onDisconnection'', ''onSituationActivation'' and ''onSituationDeactivation''. The ''onDisconnection'' method is mandatory and is invoked by the connected situation service when the respective subscriber is no longer able to listen to that situation channel, as depicted in the code snippet below.
 
  @Override
  public void onDisconnection(DisconnectionReason reason) {
@@ -118,7 +118,7 @@ The Situation Listener contains three implementable methods: ''onDisconnection''
 There are three reasons why the service disconnects subscribers:
 
 * '''CHANNEL_OFF''': The channel has been closed by the publisher that has opened it.
-* '''SINOS_OFF''': The SiNoS Service has been shut down.
+* '''SINOS_OFF''': The situation service has been shut down.
 * '''PUBLISHERS_OFF''': The channel has been closed by the service because there are no publishers connected to it.
 
 The other two methods (''onSituationActivation'' and ''onSituationDeactivation'') are optional. The ''onSituationActivation'' is invoked when the service receives a notification about a situation’s activation; the ''onSituationDeactivation'' is invoked on notifications about a situation’s deactivation. Both methods receive as parameter the situation object being notified.
@@ -146,7 +146,7 @@ The code snippet below exemplifies a Drools rule that takes advantage of the mir
 
 === Service Connection ===
 
-The Service Connection class registers subscriptions (i.e., instances of Situation Listener) to a specific SiNoS Service. The channel to which the subscription is addressed depends on the situation type handled by the Situation Listener. During the instantiation of a Service Connection, developers must provide the host and port of the SiNoS Service through which situation notifications will be published, as depicted in the code below.
+The Service Connection class registers subscriptions (i.e., instances of Situation Listener) to a specific situation service. The channel to which the subscription is addressed depends on the situation type handled by the Situation Listener. During the instantiation of a Service Connection, developers must provide the host and port of the situation service through which situation notifications will be published, as depicted in the code below.
 
  ServiceConnection service = new ServiceConnection("http://symptomsservice.com", 8080);
 
