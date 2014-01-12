@@ -3,7 +3,7 @@ We are working on a new version of SCENE able to support SiNoS 1.0.0, which we i
 
 == Situation Service ==
 
-The situation service is an [http://git.pop-es.rnp.br/sinos/blob/master/SiNoS/pkg/sinos.service.1.0.0.jar executable jar], whose service is configured by means of the [http://git.pop-es.rnp.br/sinos/tree/master/SiNoS/sinos.properties sinos.properties] configuration file. This configuration file should be stored in the directory of the jar, otherwise SiNoS uses default values for such properties.
+The situation service is an [https://dl.dropboxusercontent.com/u/17170220/SiNoS/1.0.0/sinos.service.1.0.0.jar executable jar], whose service is configured by means of the [http://git.pop-es.rnp.br/sinos/tree/master/SiNoS/sinos.properties sinos.properties] configuration file. This configuration file should be stored in the directory of the jar, otherwise SiNoS uses default values for such properties.
 
 The situation service's configurable properties are:
 
@@ -39,7 +39,7 @@ To show the manual for situation service commands, type "help" after initialisin
 
 == Publisher Helper ==
 
-In order to publish situation notification by means of SiNoS, developers should download and import [http://git.pop-es.rnp.br/sinos/blob/master/SiNoS/pkg/sinos.publisher.1.0.0.jar SiNoS' API for publishers]. Javadoc is available [http://git.pop-es.rnp.br/sinos/blob/master/SiNoS/pkg/sinos-javadoc.zip here].
+In order to publish situation notification by means of SiNoS, developers should download and import [https://dl.dropboxusercontent.com/u/17170220/SiNoS/1.0.0/sinos.publisher.1.0.0.jar SiNoS' API for publishers]. Javadoc is available [https://dl.dropboxusercontent.com/u/17170220/SiNoS/1.0.0/doc/index.html here].
 
 SCENE automatically publishes situation when they are declared as ''public''. A Situation Class is declared as public by adding a ''@Publish'' Java annotation. The ''@Publish'' annotation requires two mandatory parameters, which are the host and port of the situation service through which instances of this class will be published. The code below shows an example of a public situation class implementation.
 
@@ -84,7 +84,7 @@ SiNoS has been developed in order to allow distinct publishers to submit situati
 
 == Subscriber Helper ==
 
-In order to perform subscriptions for receiving situation notifications, developers should download and import [http://git.pop-es.rnp.br/sinos/blob/master/SiNoS/pkg/sinos.subscriber.1.0.0.jar SiNoS' API for subscribers]. Javadoc is available [http://git.pop-es.rnp.br/sinos/blob/master/SiNoS/pkg/sinos-javadoc.zip here].
+In order to perform subscriptions for receiving situation notifications, developers should download and import [https://dl.dropboxusercontent.com/u/17170220/SiNoS/1.0.0/sinos.subscriber.1.0.0.jar SiNoS' API for subscribers]. Javadoc is available [https://dl.dropboxusercontent.com/u/17170220/SiNoS/1.0.0/doc/index.html here].
 
 SiNoS' API for subscribers provides two classes: Situation Listener and the Service Connection. The Situation Listener is where subscribers define how to process each kind of situation notification. On the other hand, the Service Connection opens communication with an existing situation service in order to register subscriptions.
 
@@ -175,4 +175,4 @@ SiNoS 1.0.0 also allows subscribers to consult the existing channels in the conn
 
 == Extra Documentation ==
 
-For more information about SiNoS' design, development, usage and performance, please have a look at my [http://www.lprm.inf.ufes.br/sites/default/files/SiNoS%20-%20A%20Situation%20Notification%20Service%20Platform%20(Dissertation%20-%20Caroline%20Rizzi%20Raymundo).pdf Masters' Dissertation]
+For more information about SiNoS' design, development, usage and performance, please have a look at my [https://dl.dropboxusercontent.com/u/17170220/SiNoS/documentation/Masters_Dissertation_Caroline_Rizzi_Raymundo.pdf Masters' Dissertation]
