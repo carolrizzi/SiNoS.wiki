@@ -18,23 +18,23 @@ In order to use SiNoS for distributing situation notifications, one needs to dow
 == Downloads ==
 
 '''SiNoS 1.0.0'''
-* [http://git.pop-es.rnp.br/sinos/blob/master/SiNoS/pkg/sinos.service.1.0.0.jar Situation Service]
-* [http://git.pop-es.rnp.br/sinos/blob/master/SiNoS/pkg/sinos.publisher.1.0.0.jar Publisher Helper]
-* [http://git.pop-es.rnp.br/sinos/blob/master/SiNoS/pkg/sinos.subscriber.1.0.0.jar Subscriber Helper]
-* [http://git.pop-es.rnp.br/sinos/blob/master/SiNoS/pkg/sinos-javadoc.1.0.0.zip JavaDoc]
+* [https://dl.dropboxusercontent.com/u/17170220/SiNoS/1.0.0/sinos.service.1.0.0.jar Situation Service]
+* [https://dl.dropboxusercontent.com/u/17170220/SiNoS/1.0.0/sinos.publisher.1.0.0.jar Publisher Helper]
+* [https://dl.dropboxusercontent.com/u/17170220/SiNoS/1.0.0/sinos.subscriber.1.0.0.jar Subscriber Helper]
+* [https://dl.dropboxusercontent.com/u/17170220/SiNoS/1.0.0/doc/index.html JavaDoc]
 
 '''SiNoS 0.4.4'''
-* [http://git.pop-es.rnp.br/sinos/blob/master/SiNoS/pkg/sinos.service.0.4.4.jar Situation Service]
-* [http://git.pop-es.rnp.br/sinos/blob/master/SiNoS/pkg/sinos.publisher.0.4.4.jar Publisher Helper]
-* [http://git.pop-es.rnp.br/sinos/blob/master/SiNoS/pkg/sinos.subscriber.0.4.4.jar Subscriber Helper]
-* [http://git.pop-es.rnp.br/sinos/blob/master/SiNoS/pkg/sinos-javadoc.zip JavaDoc]
+* [https://dl.dropboxusercontent.com/u/17170220/SiNoS/0.4.4/sinos.service.0.4.4.jar Situation Service]
+* [https://dl.dropboxusercontent.com/u/17170220/SiNoS/0.4.4/sinos.publisher.0.4.4.jar Publisher Helper]
+* [https://dl.dropboxusercontent.com/u/17170220/SiNoS/0.4.4/sinos.subscriber.0.4.4.jar Subscriber Helper]
+* [https://dl.dropboxusercontent.com/u/17170220/SiNoS/0.4.4/doc/index.html JavaDoc]
 
 == Documentation ==
 
 * [https://github.com/carolrizzi/SiNoS/wiki/SiNoS-Architecture SiNoS Architecture]
 * [https://github.com/carolrizzi/SiNoS/wiki/SiNoS-1.0.0 SiNoS 1.0.0]
 * [https://github.com/carolrizzi/SiNoS/wiki/SiNoS-0.4.4 SiNoS 0.4.4]
-* [http://www.lprm.inf.ufes.br/sites/default/files/SiNoS%20-%20A%20Situation%20Notification%20Service%20Platform%20(Dissertation%20-%20Caroline%20Rizzi%20Raymundo).pdf SiNoS - A Situation Notification Service Platform (Masters' Dissertation)]
+* [https://dl.dropboxusercontent.com/u/17170220/SiNoS/documentation/Masters_Dissertation_Caroline_Rizzi_Raymundo.pdf SiNoS - A Situation Notification Service Platform (Masters' Dissertation)]
 
 '''Usage Examples'''
 * [https://github.com/carolrizzi/Jamco Jamco - Case Study]
