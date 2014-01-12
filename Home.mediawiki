@@ -15,25 +15,6 @@ In order to use SiNoS for distributing situation notifications, one needs to dow
 * [http://docs.jboss.org/drools/release/5.5.0.Final/drools-fusion-docs/html_single/index.html Drools Fusion - Complex Event Processing Module]
 * [http://git.pop-es.rnp.br/scene/tree/master/README.md SCENE Tutorial]
 
-== Architecture ==
-
-SiNoS is a service-oriented platform, which is implemented by means of the publish/subscribe paradigm. There are three main components in SiNoS' overall architecture, which are:
-* '''Publisher''': Produces and publishes situation event notifications.
-* '''Subscriber''': Listen to situation notifications.
-* '''Situation Service''': Receives notification requests from publishers and notifies situation events to subscribers.
-
-Situation notifications are performed by means of ''situation channels'', which are stored and managed in the situation service. Publishers open situation channels in the situation service and publish situation instances into those channels. Subscribers contact the situation service and request their registration in the channels that provide situations of their interest. A particular channel in the situation service may be fed by none or several publishers and may supplies situation notifications to none or several subscribers at a given time. Publishers and subscribers have a dedicated interface API, which are, respectively:
-
-* '''Publisher Helper''': provides a friendlier interface for publishers to communicate with the situation service in order to publish situation instances.
-
-* '''Subscriber Helper''': provides a friendlier interface for subscribers to communicate with the situation service in order to register subscriptions to specific types of situations.
-
-Both helpers are responsible for preventing developers from performing invalid requests and for hiding implementation details that are not related to the developers’ business logic, such as low-level remote communication issues.
-
-[[https://dl.dropboxusercontent.com/u/17170220/GeneralArchitecture.png]]
-
-== Downloads ==
-
 '''SiNoS 1.0.0'''
 * [http://git.pop-es.rnp.br/sinos/blob/master/SiNoS/pkg/sinos.service.1.0.0.jar Situation Service]
 * [http://git.pop-es.rnp.br/sinos/blob/master/SiNoS/pkg/sinos.publisher.1.0.0.jar Publisher Helper]
@@ -48,6 +29,7 @@ Both helpers are responsible for preventing developers from performing invalid r
 
 == Documentation ==
 
+* [https://github.com/carolrizzi/SiNoS/wiki/Architecture Architecture]
 * [https://github.com/carolrizzi/SiNoS/wiki/SiNoS-1.0.0 SiNoS 1.0.0]
 * [https://github.com/carolrizzi/SiNoS/wiki/SiNoS-0.4.4 SiNoS 0.4.4]
 * [http://www.lprm.inf.ufes.br/sites/default/files/SiNoS%20-%20A%20Situation%20Notification%20Service%20Platform%20(Dissertation%20-%20Caroline%20Rizzi%20Raymundo).pdf SiNoS - A Situation Notification Service Platform (Masters' Dissertation)]
