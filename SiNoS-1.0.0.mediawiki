@@ -173,3 +173,6 @@ SiNoS 1.0.0 also allows subscribers to consult the existing channels in the conn
      System.out.println("- " + channel);
  }
 
+== Extra Documentation ==
+
+For more information about SiNoS' design, development, usage and performance, please have a look at my [http://www.lprm.inf.ufes.br/sites/default/files/SiNoS%20-%20A%20Situation%20Notification%20Service%20Platform%20(Dissertation%20-%20Caroline%20Rizzi%20Raymundo).pdf Masters' Dissertation]
