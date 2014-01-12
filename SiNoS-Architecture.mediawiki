@@ -12,3 +12,7 @@ Situation notifications are performed by means of ''situation channels'', which 
 Both helpers are responsible for preventing developers from performing invalid requests and for hiding implementation details that are not related to the developers’ business logic, such as low-level remote communication issues.
 
 [[https://dl.dropboxusercontent.com/u/17170220/GeneralArchitecture.png]]
+
+For more information about how to use SiNoS service and interfaces, please have a look at:
+* [https://github.com/carolrizzi/SiNoS/wiki/SiNoS-1.0.0 SiNoS 1.0.0]
+* [https://github.com/carolrizzi/SiNoS/wiki/SiNoS-0.4.4 SiNoS 0.4.4]
