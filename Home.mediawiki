@@ -15,6 +15,8 @@ In order to use SiNoS for distributing situation notifications, one needs to dow
 * [http://docs.jboss.org/drools/release/5.5.0.Final/drools-fusion-docs/html_single/index.html Drools Fusion - Complex Event Processing Module]
 * [http://git.pop-es.rnp.br/scene/tree/master/README.md SCENE Tutorial]
 
+== Downloads ==
+
 '''SiNoS 1.0.0'''
 * [http://git.pop-es.rnp.br/sinos/blob/master/SiNoS/pkg/sinos.service.1.0.0.jar Situation Service]
 * [http://git.pop-es.rnp.br/sinos/blob/master/SiNoS/pkg/sinos.publisher.1.0.0.jar Publisher Helper]
@@ -29,7 +31,7 @@ In order to use SiNoS for distributing situation notifications, one needs to dow
 
 == Documentation ==
 
-* [https://github.com/carolrizzi/SiNoS/wiki/Architecture Architecture]
+* [https://github.com/carolrizzi/SiNoS/wiki/Architecture SiNoS Architecture]
 * [https://github.com/carolrizzi/SiNoS/wiki/SiNoS-1.0.0 SiNoS 1.0.0]
 * [https://github.com/carolrizzi/SiNoS/wiki/SiNoS-0.4.4 SiNoS 0.4.4]
 * [http://www.lprm.inf.ufes.br/sites/default/files/SiNoS%20-%20A%20Situation%20Notification%20Service%20Platform%20(Dissertation%20-%20Caroline%20Rizzi%20Raymundo).pdf SiNoS - A Situation Notification Service Platform (Masters' Dissertation)]
