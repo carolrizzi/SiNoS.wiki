@@ -31,7 +31,7 @@ In order to use SiNoS for distributing situation notifications, one needs to dow
 
 == Documentation ==
 
-* [https://github.com/carolrizzi/SiNoS/wiki/Architecture SiNoS Architecture]
+* [https://github.com/carolrizzi/SiNoS/wiki/SiNoS-Architecture SiNoS Architecture]
 * [https://github.com/carolrizzi/SiNoS/wiki/SiNoS-1.0.0 SiNoS 1.0.0]
 * [https://github.com/carolrizzi/SiNoS/wiki/SiNoS-0.4.4 SiNoS 0.4.4]
 * [http://www.lprm.inf.ufes.br/sites/default/files/SiNoS%20-%20A%20Situation%20Notification%20Service%20Platform%20(Dissertation%20-%20Caroline%20Rizzi%20Raymundo).pdf SiNoS - A Situation Notification Service Platform (Masters' Dissertation)]
