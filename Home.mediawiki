@@ -38,3 +38,9 @@ In order to use SiNoS for distributing situation notifications, one needs to dow
 
 '''Usage Examples'''
 * [https://github.com/carolrizzi/Jamco Jamco - Case Study]
+
+== Acknowledgements ==
+
+[http://www.lprm.inf.ufes.br/node/415 This project] was funded by the [http://www.cnpq.br Brazilian Research Funding Agency CNPq] under grant number 558243/2010-0, which has been conducted in the [www.lprm.inf.ufes.br Research Laboratory of Networks and Multimedia (LPRM)] of the [www.ufes.br Federal University of Espírito Santo (UFES)], under the supervision of [http://buscatextual.cnpq.br/buscatextual/visualizacv.do?id=K4760680Y1 Prof. Dr. Patrícia Dockhorn Costa].
+
+I'd like also to thanks [http://buscatextual.cnpq.br/buscatextual/visualizacv.do?id=K4356340U2 Isaac Simões Araújo Pereira], who have developed [http://ieeexplore.ieee.org/xpl/articleDetails.jsp?tp=&arnumber=6523827&queryText%3Dcogsima+2013+pereira SCENE] and significantly contributed to SiNoS' design.
