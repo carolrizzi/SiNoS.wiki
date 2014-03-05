@@ -13,7 +13,7 @@ In order to use SiNoS for distributing situation notifications, one needs to dow
 
 * [http://docs.jboss.org/drools/release/5.5.0.Final/drools-expert-docs/html_single/index.html Drools Expert - The Rule Language]
 * [http://docs.jboss.org/drools/release/5.5.0.Final/drools-fusion-docs/html_single/index.html Drools Fusion - Complex Event Processing Module]
-* [http://git.pop-es.rnp.br/scene/tree/master/README.md SCENE Tutorial]
+* [https://github.com/pereirazc/SCENE/blob/master/README.md SCENE Tutorial]
 
 == Downloads ==
 
