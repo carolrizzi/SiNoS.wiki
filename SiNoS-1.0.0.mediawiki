@@ -175,4 +175,9 @@ SiNoS 1.0.0 also allows subscribers to consult the existing channels in the conn
 
 == Extra Documentation ==
 
-For more information about SiNoS' design, development, usage and performance, please have a look at my [https://dl.dropboxusercontent.com/u/17170220/SiNoS/documentation/Masters_Dissertation_Caroline_Rizzi_Raymundo.pdf Masters' Dissertation]
+For more information about SiNoS' design, development, usage and performance, please have a look at:
+
+[https://dl.dropboxusercontent.com/u/17170220/SiNoS/documentation/Masters_Dissertation_Caroline_Rizzi_Raymundo.pdf  Rizzi Raymundo, C., 2013. SiNoS - A Situation Notification Service Platform. Master Thesis, Federal University of Espirito Santo.]
+
+[http://ieeexplore.ieee.org/xpl/articleDetails.jsp?tp=&arnumber=6816563&searchWithin%3Dp_First_Names%3Acaroline%26searchWithin%3Dp_Last_Names%3Arizzi+raymundo%26matchBoolean%3Dtrue%26queryText%3D%28p_Authors%3Arizzi+raymundo%2C+caroline%29 Rizzi Raymundo, C., Dockhorn Costa, P., Almeida, J.P.A., Pereira, I., 2014. An infrastructure for distributed rule-based situation management. IEEE International Inter-Disciplinary Conference on Cognitive Methods in Situation Awareness and Decision Support. pp. 202 - 208.]
+
